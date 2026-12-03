@@ -171,3 +171,7 @@ PowerShell 5.1 向外部程序传递内嵌双引号仍有局限，新入口不�
 ## 许可证
 
 [MIT](LICENSE) © 2026 AI Girls Institute
+
+## Codex 可选集成
+
+[Windows Codex 集成](integrations/codex/README.md) 可检查常见的 shell 写入，并在个人账号读取前核验登录名。在 Codex 配置中指定你自己的 GitHub 登录名。

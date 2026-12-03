@@ -171,3 +171,7 @@ With execution policy `Restricted`, PowerShell rejects the `.ps1` entry instead 
 ## License
 
 [MIT](LICENSE) © 2026 AI Girls Institute
+
+## Optional Codex integration
+
+The [Windows Codex integration](integrations/codex/README.md) checks common shell writes and supports verified personal-account reads. Set the expected GitHub login in your Codex configuration.
